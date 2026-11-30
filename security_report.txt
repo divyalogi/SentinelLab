@@ -1,0 +1,22 @@
+================================
+       SENTINELLAB SOC
+================================
+SECURITY LOG ANALYSIS
+Failed logins: 7
+Successful logins: 1
+--------------------------------
+THREAT DETECTION AND ALERTS
+IP Address: 192.168.1.50
+Targeted Username: user
+Failed Attempts: 6
+First Event Time: Nov 30 10:15:21
+Alert Severity: HIGH
+Investigation: Possible brute-force attack detected.
+--------------------------------
+IP Address: 10.0.0.15
+Targeted Username: root
+Failed Attempts: 1
+First Event Time: Nov 30 10:17:15
+Alert Severity: LOW
+Investigation: A small number of failed login attempts detected.
+--------------------------------
