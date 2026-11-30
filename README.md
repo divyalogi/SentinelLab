@@ -42,3 +42,6 @@ This project currently uses simulated authentication logs and predefined rule-ba
 
 ## Author
 Divya Moorthy
+## Dashboard Preview
+
+![SentinelLab SOC Dashboard](sentinellab-dashboard.png)
